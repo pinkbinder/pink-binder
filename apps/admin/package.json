@@ -31,21 +31,21 @@
     "@tanstack/solid-router": "^1.170.43",
     "@tanstack/solid-router-ssr-query": "^1.167.3",
     "@tanstack/solid-start": "^1.169.7",
-    "lucide-solid": "^1.78.0",
-    "solid-js": "^1.9.20"
+    "lucide-solid": "^1.81.0",
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.70.1",
+    "@cloudflare/vite-plugin": "^1.70.2",
     "@repo/typescript-config": "workspace:*",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/router-cli": "^1.168.0",
     "@types/node": "^26.6.6",
-    "cf": "^1.0.0-rc.4",
+    "cf": "^1.0.0-rc.6",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-solid": "^2.11.17",
     "wrangler": "^4.167.0"
   }
