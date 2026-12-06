@@ -22,26 +22,26 @@
     "deploy:preview": "cf previews deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.9",
-    "@astrojs/solid-js": "^7.1.6",
-    "@medusajs/js-sdk": "^2.23.0",
+    "@astrojs/cloudflare": "14.4.10",
+    "@astrojs/solid-js": "^8.0.0",
+    "@medusajs/js-sdk": "^2.23.2",
     "@nanostores/solid": "^1.1.1",
     "@repo/config": "workspace:*",
     "@repo/data": "workspace:*",
     "@repo/marketplaces": "workspace:*",
     "@repo/ui": "workspace:*",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "nanostores": "^1.5.5",
-    "solid-js": "^1.9.20"
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@repo/typescript-config": "workspace:*",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.6",
-    "cf": "^1.0.0-rc.4",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "cf": "^1.0.0-rc.7",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "wrangler": "^4.167.0"
